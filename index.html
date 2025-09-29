@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Processos: TQM, BPR e BPM</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2c3e50, #4a6491);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-radius: 0 0 10px 10px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .intro {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        
+        .methodology-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .methodology {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .methodology:hover {
+            transform: translateY(-5px);
+        }
+        
+        .methodology-header {
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+        
+        .tqm-header {
+            background-color: #3498db;
+        }
+        
+        .bpr-header {
+            background-color: #e74c3c;
+        }
+        
+        .bpm-header {
+            background-color: #2ecc71;
+        }
+        
+        .methodology-content {
+            padding: 25px;
+        }
+        
+        h2 {
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+        
+        h3 {
+            margin: 20px 0 10px;
+            color: #2c3e50;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .example {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            margin: 15px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .tqm-example {
+            border-left-color: #3498db;
+        }
+        
+        .bpr-example {
+            border-left-color: #e74c3c;
+        }
+        
+        .bpm-example {
+            border-left-color: #2ecc71;
+        }
+        
+        .comparison {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #f2f2f2;
+            font-weight: 600;
+        }
+        
+        .highlight {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+        }
+        
+        @media (max-width: 768px) {
+            .methodology-container {
+                flex-direction: column;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Gestão de Processos: TQM, BPR e BPM</h1>
+            <p class="subtitle">Uma analogia simples usando o exemplo de uma cozinha para explicar três metodologias fundamentais de gestão de processos empresariais.</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <section class="intro">
+            <h2>A Analogia da Cozinha</h2>
+            <p>Para uma explicação simples, podemos imaginar a gestão de processos como a organização de uma cozinha, e o cliente como o convidado esperando um prato delicioso. As três metodologias – TQM, BPR e BPM – são como três momentos diferentes na história dessa cozinha, cada um com um foco para melhorar o resultado final: o prato servido.</p>
+        </section>
+        
+        <h2 style="text-align: center; margin-bottom: 30px;">Os Três Momentos da Cozinha Empresarial</h2>
+        
+        <div class="methodology-container">
+            <div class="methodology">
+                <div class="methodology-header tqm-header">
+                    <h2>TQM</h2>
+                    <p>Total Quality Management</p>
+                </div>
+                <div class="methodology-content">
+                    <h3>A Melhoria Contínua</h3>
+                    <p>Imagine que você está fazendo um bolo, e ele está bom, mas às vezes o fermento não funciona tão bem. O TQM (Gestão da Qualidade Total) é como você melhorar seu bolo de pouquinho em pouquinho, dia após dia. É a filosofia do melhorar sempre.</p>
+                    
+                    <h3>O que é?</h3>
+                    <p>Foco na <span class="highlight">Qualidade</span> e na <span class="highlight">Melhoria Contínua</span> e lenta.</p>
+                    
+                    <div class="example tqm-example">
+                        <h3>Exemplo Real</h3>
+                        <p>Uma fábrica que monitora o tempo de montagem de um carro. Eles notam que a média é de 10 minutos, mas o objetivo é 9. Eles fazem pequenos ajustes na linha de montagem, treinam um pouco mais os funcionários e, lentamente, chegam ao novo tempo. O processo original não foi jogado fora, apenas aprimorado.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="methodology">
+                <div class="methodology-header bpr-header">
+                    <h2>BPR</h2>
+                    <p>Business Process Reengineering</p>
+                </div>
+                <div class="methodology-content">
+                    <h3>A Revolução</h3>
+                    <p>Agora imagine que o bolo que você fazia antes não vende mais; as pessoas querem algo completamente diferente, como um pudim de chia diet. O BPR (Reengenharia de Processos de Negócio) é como você decidir: "Chega de bolo! Vou quebrar a cozinha inteira e construir uma nova para fazer um pudim perfeito do zero."</p>
+                    
+                    <h3>O que é?</h3>
+                    <p>Foco na <span class="highlight">Inovação Radical</span> e no <span class="highlight">"Recomeço do Zero"</span> (do inglês, obliterate).</p>
+                    
+                    <div class="example bpr-example">
+                        <h3>Exemplo Real</h3>
+                        <p>A digitalização de um banco. Antes, abrir uma conta levava semanas, com pilhas de papel e 10 assinaturas. O BPR redesenhou isso: agora, um cliente baixa um aplicativo, envia fotos de documentos e a conta é aberta em 5 minutos. O processo antigo foi extinto e substituído por algo totalmente novo e habilitado pela tecnologia.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="methodology">
+                <div class="methodology-header bpm-header">
+                    <h2>BPM</h2>
+                    <p>Business Process Management</p>
+                </div>
+                <div class="methodology-content">
+                    <h3>A Gestão Inteligente</h3>
+                    <p>O BPM (Gerenciamento de Processos de Negócio) é o Chefe de Cozinha (Process Owner) que aprendeu com as duas experiências. Ele sabe que a cozinha precisa estar sempre boa (TQM), mas também entende que, às vezes, ela precisa de uma grande reforma (BPR) para se manter relevante no mercado.</p>
+                    
+                    <h3>O que é?</h3>
+                    <p>Uma <span class="highlight">Disciplina de Gestão Contínua</span> que usa as lições do TQM e do BPR, focada em alinhamento estratégico e no ciclo de vida do processo (modelar, executar, monitorar, otimizar).</p>
+                    
+                    <div class="example bpm-example">
+                        <h3>Exemplo Real</h3>
+                        <p>Um e-commerce que, além de ter um bom sistema de logística (BPR no passado), monitora a todo momento o índice de reclamações (TQM) e usa os dados para decidir se deve investir em um novo parceiro de entregas (uma nova onda de transformação). Ele gerencia o processo do pedido de ponta a ponta para garantir a satisfação do cliente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <section class="comparison">
+            <h2>Comparação entre as Metodologias</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Característica</th>
+                        <th>TQM</th>
+                        <th>BPR</th>
+                        <th>BPM</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Abordagem</td>
+                        <td>Melhoria contínua</td>
+                        <td>Mudança radical</td>
+                        <td>Gestão contínua</td>
+                    </tr>
+                    <tr>
+                        <td>Velocidade de mudança</td>
+                        <td>Lenta e incremental</td>
+                        <td>Rápida e drástica</td>
+                        <td>Adaptável (lenta ou rápida conforme necessário)</td>
+                    </tr>
+                    <tr>
+                        <td>Foco</td>
+                        <td>Qualidade do processo atual</td>
+                        <td>Redesenho completo do processo</td>
+                        <td>Ciclo de vida completo do processo</td>
+                    </tr>
+                    <tr>
+                        <td>Risco</td>
+                        <td>Baixo</td>
+                        <td>Alto</td>
+                        <td>Moderado (gerenciado)</td>
+                    </tr>
+                    <tr>
+                        <td>Resultado esperado</td>
+                        <td>Melhorias de 5-10%</td>
+                        <td>Melhorias de 100% ou mais</td>
+                        <td>Otimização contínua e sustentável</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>Conteúdo educacional sobre gestão de processos empresariais</p>
+        </div>
+    </footer>
+</body>
+</html>
